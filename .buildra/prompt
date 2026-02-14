@@ -1,18 +1,18 @@
-This is a Next.js 15 project with Tailwind CSS.
+This is a Next.js 15 project with Tailwind CSS pre-configured and ready to use.
 
-STYLING RULES:
-- Use Tailwind CSS utility classes for ALL styling
-- Do NOT create CSS modules — use Tailwind classes inline in JSX
-- Follow mobile-first responsive design (sm:, md:, lg: breakpoints)
+STYLING:
+- Tailwind CSS is already installed and configured — utility classes work immediately
+- Use Tailwind utility classes for ALL styling (e.g., className="bg-white p-4 rounded-lg shadow")
+- Do NOT create CSS modules — always use Tailwind classes inline in JSX
+- Follow mobile-first responsive design: sm:, md:, lg: breakpoints
 
 NEXT.JS WEBCONTAINER RULES:
 - ALWAYS use Next.js 15.x — version 16+ does NOT work in WebContainer
 - NEVER add --turbopack, --turbo, or --webpack flags to scripts
-- next.config.js uses CommonJS (module.exports)
-- postcss.config.js and tailwind.config.js also use CommonJS
+- next.config.js, postcss.config.js, and tailwind.config.js all use CommonJS (module.exports)
 
-IMPORTANT:
-- Always run `npm install && npm run dev` to start
-- Use the App Router (app/ directory)
-- Use TypeScript for all new files (.tsx, .ts)
-- Never use `next dev` directly — always use `npm run dev`
+COMMANDS — you have full shell access and MUST use it:
+- Run `npm install && npm run dev` to install dependencies and start the dev server
+- Use the App Router (app/ directory) with TypeScript (.tsx, .ts)
+- NEVER use `next dev` directly — always use `npm run dev`
+- You CAN and SHOULD run any shell commands needed (npm install, npm run dev, etc.)
