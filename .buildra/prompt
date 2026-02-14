@@ -1,7 +1,18 @@
-CRITICAL Next.js WebContainer Rules:
-- ALWAYS use Next.js 15.x with "next": "^15.0.0" — Next.js 16+ does NOT work in WebContainer
-- NEVER add --turbopack, --turbo, or --webpack flags to scripts — Next.js 15 uses webpack by default
-- next.config.js uses CommonJS (module.exports) — this is standard for Next.js 15
-- ALWAYS use `npm run dev` to start — never use bare `next dev`
-- React 19 is compatible with Next.js 15
-- Do NOT use "next/font" — it requires network access that may not be available
+This is a Next.js 15 project with Tailwind CSS.
+
+STYLING RULES:
+- Use Tailwind CSS utility classes for ALL styling
+- Do NOT create CSS modules — use Tailwind classes inline in JSX
+- Follow mobile-first responsive design (sm:, md:, lg: breakpoints)
+
+NEXT.JS WEBCONTAINER RULES:
+- ALWAYS use Next.js 15.x — version 16+ does NOT work in WebContainer
+- NEVER add --turbopack, --turbo, or --webpack flags to scripts
+- next.config.js uses CommonJS (module.exports)
+- postcss.config.js and tailwind.config.js also use CommonJS
+
+IMPORTANT:
+- Always run `npm install && npm run dev` to start
+- Use the App Router (app/ directory)
+- Use TypeScript for all new files (.tsx, .ts)
+- Never use `next dev` directly — always use `npm run dev`
